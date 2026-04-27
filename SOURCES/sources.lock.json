@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "gst-plugins-ugly-1.28.0.tar.xz",
+      "gost12": "8bfc59f1aa393d23d4f4993b3da5e50d3a980566f7aa4fdb30c97628d723e610",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "gst-plugins-ugly-1.28.0.tar.xz",
+      "remote_url": "https://gstreamer.freedesktop.org/src/gst-plugins-ugly/gst-plugins-ugly-1.28.0.tar.xz",
+      "sha256": "743f28b93c941e0af385ab193a2150f9f79bc6269adc639f6475d984794c217c",
+      "size": 212400,
+      "token": "https://gstreamer.freedesktop.org/src/gst-plugins-ugly/gst-plugins-ugly-1.28.0.tar.xz",
+      "wanted": "gst-plugins-ugly-1.28.0.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "gstreamer1-plugins-ugly-free",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.28.0-1",
+    "name": "gstreamer1-plugins-ugly-free",
+    "release": "1",
+    "version": "1.28.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "gstreamer1-plugins-ugly-free.spec",
+    "gost12": "0471d0674df0b8c67e3c256be266c27b7a175047eb095dce4a40e04e7ac0f53d",
+    "preprocessed_sha256": "1786866e5db53be11289a0b71d7f812c6a6566cdcf51b61f716360957c791b3e",
+    "sha256": "ccecb55017154b588f9188710e49086fb91b5eba0a3276b13de7a41fe15119e6"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:gstreamer1-plugins-ugly-free:gstreamer1-plugins-ugly-free:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "check",
+      "gcc",
+      "gettext-devel",
+      "gstreamer1-devel >= 1.28.0",
+      "gstreamer1-plugins-base-devel >= 1.28.0",
+      "liba52-devel",
+      "libcdio-devel",
+      "libdvdread-devel",
+      "libmpeg2-devel",
+      "meson >= 0.48.0",
+      "pkgconfig"
+    ],
+    "Conflicts": [
+      "gstreamer1-plugins-ugly < 1.22.7-2"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/gstreamer1-plugins-ugly-free@1.28.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "b9f965dc5ebb277fd31569932eadc6a416a426ccde2bdfd53f8549ced4ed59db",
+  "metadata_format": 2,
+  "package_dir": "gstreamer1-plugins-ugly-free",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/gstreamer1-plugins-ugly-free.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "gst-plugins-ugly-1.28.0.tar.xz",
+        "gost12": "8bfc59f1aa393d23d4f4993b3da5e50d3a980566f7aa4fdb30c97628d723e610",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "gst-plugins-ugly-1.28.0.tar.xz",
+        "remote_url": "https://gstreamer.freedesktop.org/src/gst-plugins-ugly/gst-plugins-ugly-1.28.0.tar.xz",
+        "sha256": "743f28b93c941e0af385ab193a2150f9f79bc6269adc639f6475d984794c217c",
+        "size": 212400,
+        "token": "https://gstreamer.freedesktop.org/src/gst-plugins-ugly/gst-plugins-ugly-1.28.0.tar.xz",
+        "wanted": "gst-plugins-ugly-1.28.0.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.28.0-1",
+    "gost12": "0471d0674df0b8c67e3c256be266c27b7a175047eb095dce4a40e04e7ac0f53d",
+    "license": "LGPL-2.0-or-later AND LGPL-2.1-or-later AND CC0-1.0",
+    "name_tag": "gstreamer1-plugins-ugly-free",
+    "preprocessed_sha256": "1786866e5db53be11289a0b71d7f812c6a6566cdcf51b61f716360957c791b3e",
+    "release": "1",
+    "sha256": "ccecb55017154b588f9188710e49086fb91b5eba0a3276b13de7a41fe15119e6",
+    "summary": "GStreamer streaming media framework \"ugly\" plugins",
+    "url": "http://gstreamer.freedesktop.org/",
+    "version": "1.28.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "gstreamer.freedesktop.org"
+    ]
+  }
+}
